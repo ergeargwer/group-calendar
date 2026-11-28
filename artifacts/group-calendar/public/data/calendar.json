@@ -35,6 +35,12 @@
       "nickname": "珍妮花",
       "emoji": "👤",
       "createdAt": "2026-11-06T07:05:52.544Z"
+    },
+    {
+      "id": 7,
+      "nickname": "阿信",
+      "emoji": "👤",
+      "createdAt": "2026-11-28T14:05:13.869Z"
     }
   ],
   "marks": {
@@ -107,6 +113,6 @@
       "ts": 1795144768732
     }
   },
-  "nextUserId": 7,
-  "updatedAt": 1795144768732
+  "nextUserId": 8,
+  "updatedAt": 1795874713869
 }
