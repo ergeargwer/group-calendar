@@ -41,6 +41,12 @@
       "nickname": "阿信",
       "emoji": "👤",
       "createdAt": "2026-11-28T14:05:13.869Z"
+    },
+    {
+      "id": 8,
+      "nickname": "螺絲",
+      "emoji": "👤",
+      "createdAt": "2026-12-03T07:49:47.319Z"
     }
   ],
   "marks": {
@@ -119,8 +125,16 @@
     "林阿信\t2026-12-13": {
       "marked": false,
       "ts": 1796056342251
+    },
+    "螺絲\t2026-12-26": {
+      "marked": true,
+      "ts": 1796284218764
+    },
+    "螺絲\t2026-12-27": {
+      "marked": false,
+      "ts": 1796284302815
     }
   },
-  "nextUserId": 8,
-  "updatedAt": 1796056342251
+  "nextUserId": 9,
+  "updatedAt": 1796284302815
 }
